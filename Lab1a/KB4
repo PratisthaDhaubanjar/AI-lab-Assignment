@@ -1,0 +1,8 @@
+% Lab 1A - Knowledge Base 4(Variables and Unification)
+female(anita).
+female(chitra).
+female(diya).
+admires(bikash,anita).
+admires(bikash,chitra).
+admires(rohan,diya).
+admire(anita,rohan).
