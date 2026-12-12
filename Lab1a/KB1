@@ -1,0 +1,10 @@
+%Lab 1A - Knowledge Base 1(Facts)
+student(anita).
+teacher(bikash).
+student(chitra).
+female(anita).
+female(chitra).
+playsGuitar(bikash).
+palysFootball(anita).
+collegeFestival.
+ 
