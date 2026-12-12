@@ -8,3 +8,5 @@ KB5 - Variables in Rules and Jealousy Relationship
 
 Lab 1B
 Family Trees
+
+All programs are written in Prolog
