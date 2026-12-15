@@ -1,9 +1,9 @@
 % Knowledge Base 4(Variables and Unification)
-% Scenarios: Student Admiration Relationship
+% Scenario: Student Admiration Relationship
 female(anita).
 female(chitra).
 female(diya).
 admires(bikash,anita).
 admires(bikash,chitra).
 admires(rohan,diya).
-admire(anita,rohan).
+admires(anita,rohan).
