@@ -1,14 +1,16 @@
-##KB1 
-KB1 consists of a collection of facts that represent information that is unconditionally true. Each fact describes a student, gender, activity, or event. Prolog stores these facts and uses them to answer queries. Facts are written using lowercase letters and end with a full stop.
+# Lab 1A – Prolog Knowledge Bases
+
+##KB1
+KB1 contains basic facts about college students, their roles, hobbies, and college activities. These facts represent information that is already known to be true. For example, student(anita). represents Anita as a student, and playsGuitar(bikash). represents that Bikash plays guitar. Prolog stores these facts in its knowledge base and uses them to answer queries. Each fact ends with a full stop (.).
 
 ##KB2
-KB2 contains two facts and three rules. Facts represent unconditional information, whereas rules represent conditional information. The symbol :- means "if". Prolog uses Modus Ponens to derive new facts from existing facts and rules. for example, since Chitra is happy, prolog can infer that she listens to music and consequently plays guitar.
+KB2 contains both facts and rules. Facts represent information that is already true, whereas rules describe something that is true under certain conditions. The :- symbol means "if" in Prolog. For example, since Chitra is happy, Prolog can conclude that she listens to music. From this fact, it can also conclude that Chitra plays guitar. Similarly, Anita plays guitar because she listens to music. This shows how Prolog uses facts and rules to make conclusions.
 
 ##KB3
-KB3 demonstrates conjunction and disjunction in Prolog. A comma (,) represents AND, meaning both conditions must be true. A semicolon (;) represents OR, meaning at least one condition must be true. Multiple rules with the same head can also represent disjunction. In this scenario, Bikash must satisfy both conditions, whereas Chitra needs to satisfy only one condition to play guitar.
+KB3 explains conjunction and disjunction in Prolog. A comma (,) represents AND, which means all conditions must be true. A semicolon (;) represents OR, which means at least one condition must be true. For example, a student may play guitar if they are both happy and listen to music, or if they satisfy either one of the given conditions. These operators help us write rules based on different conditions.
 
 ##KB4
-KB4 introduces variables and unification in Prolog. Variables begin with uppercase letters and represent unknown values. For example, female(X) allows Prolog to find all individuals who are female. Unification is the process of matching variables with values in the knowledge base. Prolog can provide multiple solutions by binding the variable to different matching individuals.
+KB4 introduces variables and unification in Prolog. Variables always begin with a capital letter, such as X and Y. They are used when we do not know the exact value. For example, female(X) can be used to find all individuals who are female. Prolog matches the variable with the available facts and returns the matching values. This process is called unification.
 
 ##KB5
-KB5 contains four facts and one general rule. The rule defines jealousy using three variables: X, Y, and Z. It states that X is jealous of Y if both admire the same person Z. The comma represents conjunction (AND), meaning both conditions must be satisfied. This demonstrates how Prolog uses variables and logical rules to identify relationships between different individuals.
+KB5 uses facts and a general rule with variables X, Y, and Z. The rule jealous(X,Y) :- admires(X,Z), admires(Y,Z). means that X is jealous of Y if both admire the same person Z. The comma means that both conditions must be true. This rule allows Prolog to find jealousy relationships between different individuals without writing a separate rule for each person.
