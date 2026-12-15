@@ -1,10 +1,13 @@
-%Lab 1A - Knowledge Base 1(Facts)
+% Knowledge Base 1(Facts)
+%Scenario : College Students
 student(anita).
 teacher(bikash).
 student(chitra).
+student(rohan).
 female(anita).
 female(chitra).
 playsGuitar(bikash).
-palysFootball(anita).
+playsFootball(anita).
+playsCricket(rohan).
 collegeFestival.
  
