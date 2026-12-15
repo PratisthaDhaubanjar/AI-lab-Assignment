@@ -1,4 +1,5 @@
-% Lab 1A - Knowledge Base 4(Variables and Unification)
+% Knowledge Base 4(Variables and Unification)
+% Scenarios: Student Admiration Relationship
 female(anita).
 female(chitra).
 female(diya).
