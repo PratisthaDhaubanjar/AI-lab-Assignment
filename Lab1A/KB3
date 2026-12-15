@@ -1,12 +1,16 @@
-% Lab 1A - Knowledge Base 3 (Conjunction and Disjunction)
+ Knowledge Base 3 (Conjunction and Disjunction)
+%Scenario: Student Participation in Musical Activities
 happy(bikash).
 listensToMusic(chitra).
+
 %conjunction(AND)
 playsGuitar(chitra):-
     listensToMusic(chitra),
     happy(chitra).
+
 %disjunction(OR)
 playsGuitar(bikash):-
     listensToMusic(bikash).
+
 playsGuitar(bikash):-
-    happy(bikas
+    happy(bikash).
