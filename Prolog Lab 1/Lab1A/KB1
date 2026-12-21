@@ -22,5 +22,17 @@ listensToMusic(anita).
 playsGuitar(chitra) :- 
 listensToMusic(chitra).
 
-
+%Knowledge Base 3
+%Scenario: Student Participation in Musical Activities
+happy(bikash).
+listensToMusic(chitra).
+%conjunction(AND)
+playsGuitar(chitra):-
+    listensToMusic(chitra),
+    happy(chitra).
+%disjunction(OR)
+playsGuitar(bikash):-
+    listensToMusic(bikash).
+playsGuitar(bikash):-
+    happy(bikash).
 
