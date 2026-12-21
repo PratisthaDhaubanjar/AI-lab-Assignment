@@ -1,5 +1,8 @@
-% Knowledge Base 1(Facts)
+%
+% Knowledge Base 1
 %Scenario : College Students
+%Description :Facts about students,teachers, their gender and extracurricular activities.
+%
 student(anita).
 teacher(bikash).
 student(chitra).
@@ -10,9 +13,12 @@ playsGuitar(bikash).
 playsFootball(anita).
 playsCricket(rohan).
 collegeFestival.
- 
+
+ %
 %Knowlege Base 2
 %Scenario: Student Activities based on Interest
+%Description : Rules showing how Student's interest and happiness are related to activities.
+%
 happy(chitra).
 listensToMusic(anita).
 listensToMusic(chitra) :- 
@@ -22,8 +28,11 @@ listensToMusic(anita).
 playsGuitar(chitra) :- 
 listensToMusic(chitra).
 
+%
 %Knowledge Base 3
 %Scenario: Student Participation in Musical Activities
+%Description : Demonstration of conjunction(AND) and Disjunction (OR) using Prolog rules.
+%
 happy(bikash).
 listensToMusic(chitra).
 %conjunction(AND)
@@ -36,8 +45,11 @@ playsGuitar(bikash):-
 playsGuitar(bikash):-
     happy(bikash).
 
+%
 % Knowledge Base 4
 % Scenario: Student Admiration Relationship
+%Facts representing admiration relationships among college students
+%
 female(anita).
 female(chitra).
 female(diya).
@@ -46,8 +58,11 @@ admires(bikash,chitra).
 admires(rohan,diya).
 admires(anita,rohan).
 
+%
 % Knowledge Base 5
 % Scenario: Jealousy among college students
+%Description : Demonstration of a general jealousy rule using shared admiration.
+%
 admires(anita,rohan).
 admires(bikash,rohan).
 admires(chitra,deepak).
