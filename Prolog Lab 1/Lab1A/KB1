@@ -11,3 +11,16 @@ playsFootball(anita).
 playsCricket(rohan).
 collegeFestival.
  
+%Knowlege Base 2
+%Scenario: Student Activities based on Interest
+happy(chitra).
+listensToMusic(anita).
+listensToMusic(chitra) :- 
+happy(chitra).
+playsGuitar(anita) :- 
+listensToMusic(anita).
+playsGuitar(chitra) :- 
+listensToMusic(chitra).
+
+
+
