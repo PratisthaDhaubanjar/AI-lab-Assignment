@@ -46,3 +46,13 @@ admires(bikash,chitra).
 admires(rohan,diya).
 admires(anita,rohan).
 
+% Knowledge Base 5
+% Scenario: Jealousy among college students
+admires(anita,rohan).
+admires(bikash,rohan).
+admires(chitra,deepak).
+admires(deepak,chitra).
+% General rules for jealousy
+jealous(X,Y):-
+admires(X,Z),
+admires(Y,Z).
