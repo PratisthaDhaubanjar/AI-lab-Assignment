@@ -36,3 +36,13 @@ playsGuitar(bikash):-
 playsGuitar(bikash):-
     happy(bikash).
 
+% Knowledge Base 4
+% Scenario: Student Admiration Relationship
+female(anita).
+female(chitra).
+female(diya).
+admires(bikash,anita).
+admires(bikash,chitra).
+admires(rohan,diya).
+admires(anita,rohan).
+
